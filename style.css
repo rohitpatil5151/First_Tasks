@@ -1,0 +1,145 @@
+header{
+  color: blue;
+  /* border-radius: */
+  text-align: center;
+  margin: 20px;
+  /* padding: 30; */
+  
+
+}
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Top and bottom banners */
+.banner {
+  width: 800px;
+  text-align: center;
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 20px 0;
+  font-weight: bold;
+  font-size: 18px;
+  color: #444;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Container box */
+.container {
+  width: 800px;
+  background: linear-gradient(135deg, #a445b2, #fa4299);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Heading inside box */
+.heading {
+  text-align: center;
+  background: transparent;
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* White form area */
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  color: #333;
+}
+
+/* Input group layout */
+.form-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.form-group input,
+.form-group select {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Gender, hobbies, courses */
+.gender, .hobbies, .courses {
+  margin: 15px 0;
+}
+
+.gender label,
+.hobbies label,
+.courses label {
+  margin-right: 15px;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+table input {
+  width: 90%;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn-group {
+  text-align: right;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:first-child {
+  background: #ccc;
+}
+
+button:last-child {
+  background: linear-gradient(135deg, #a445b2, #fa4299);
+  color: #fff;
+}
+
+footer{
+  color: green;
+}
+
+
